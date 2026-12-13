@@ -1,0 +1,17 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Aykaru
+  structure:
+    - type: section
+      key: documentation
+      title: Documentation
+      path: documentation
+      children:
+        - type: space
+          key: docs
+          title: Aykaru Docs
+          path: docs
+          default: true
+          content:
+            directory: ./
+            language: en
