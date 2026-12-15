@@ -1,17 +1,18 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: Aykaru
+  title: "Aykaru "
   structure:
-    - type: section
-      key: documentation
+    - type: space
+      key: space-1
       title: Documentation
       path: documentation
-      children:
-        - type: space
-          key: docs
-          title: Aykaru Docs
-          path: docs
-          default: true
-          content:
-            directory: ./
-            language: en
+      default: true
+      content:
+        directory: ./documentation
+    - type: space
+      key: space-2
+      title: Imported content
+      path: imported-content
+      draft: true
+      content:
+        directory: ./imported-content
